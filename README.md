@@ -78,7 +78,7 @@ python3 bot.py
 <details><summary><b> Credits :</b></summary>
 ### Credits
 
-- Telegram channel 👉<a href="https://t.me/tech_freak_tamil">Click here</a>
+- Telegram channel 👉<a href="https://t.me/Tamil_Blaster_Hit">Click here</a>
 
 - Thanks To Dan For His Awsome [Libary](https://github.com/pyrogram/pyrogram)
 
